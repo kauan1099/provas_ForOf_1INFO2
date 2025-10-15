@@ -1,0 +1,21 @@
+<script>
+  /*
+  Alunos Aprovados
+Você possui um array de notas de alunos: [8.5, 3.7, 6.9, 7.0, 5.2].
+Peça para o usuário adicionar uma nova nota. Depois, usando for...of, conte quantos alunos foram aprovados, considerando que a nota de corte estabelecida foi 6.0.
+Exiba o número total de alunos aprovados.
+  */
+
+
+  const nota = Number(prompt("Informe uma nova nota"));
+  let a = [8.5, 3.7, 6.9, 7.0, 5.2]
+  a.push(nota)
+  let aprovados = 0
+  for (let notaTotal of a) {
+    if (notaTotal >= 6) {
+      aprovados++;
+    }
+  }
+
+  alert(`Os aprovados são: ${aprovados}`);
+</script>

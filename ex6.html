@@ -1,0 +1,21 @@
+<script>
+    /*
+   Contador de Nomes Curtos
+Dado o array de nomes: ["Ana", "Carlos", "Beatriz", "Ivo", "Fernanda", "Eder"].
+Peça ao usuário para inserir um novo nome no array. 
+Em seguida, utilizando for...of, conte quantos nomes na lista possuem menos de 5 caracteres. 
+Apresente para o usuário qual o número total de nomes curtos encontrados.
+   */
+
+    let nomes = ["Ana", "Carlos", "Beatriz", "Ivo", "Fernanda", "Eder"];
+    let nome = prompt("Informe um novo nome:");
+    nomes.push(nome);
+    let nomescurtos = [];
+
+    for (let quantidade of nomes) {
+        if (quantidade.length < 5) {
+            nomescurtos.push(quantidade);
+        }
+    }
+    alert("O número total de nomes curtos encontrados é: " + nomescurtos.length);
+</script>
